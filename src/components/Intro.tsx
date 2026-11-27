@@ -2,6 +2,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Suspense, lazy, useEffect, useMemo, useState } from 'react'
 import { img, plate, preload } from '../assets'
 import { config } from '../config'
+import { music } from '../lib/music'
 import { dateParts } from '../lib/date'
 import { Monogram } from './Ornaments'
 
@@ -46,6 +47,7 @@ export default function Intro({ onOpenStart, onOpened }: { onOpenStart: () => vo
     preload([img.venuePlate, img.venueInterior, img.doorLeft, img.doorRight, img.curtain]).then(() => setLoaded(true))
     // and warm up the first card's photographs in the background
     preload([img.heroArch, img.cardArch, img.kalash, img.goldfoil, img.paper])
+    music.preload()
   }, [])
 
   useEffect(() => {
@@ -107,7 +109,7 @@ export default function Intro({ onOpenStart, onOpened }: { onOpenStart: () => vo
               <span className="btn-open__shine" />
               Open the invitation
             </motion.button>
-            <p className="intro__hint">Tap to open · best with sound on</p>
+            <p className="intro__hint">{music.available ? 'Tap to open · best with sound on' : 'Tap to open'}</p>
           </motion.div>
         )}
       </AnimatePresence>

@@ -74,7 +74,7 @@ export default function App() {
         )}
       </AnimatePresence>
 
-      {opened && <MusicToggle />}
+      {started && <MusicToggle />}
     </>
   )
 }

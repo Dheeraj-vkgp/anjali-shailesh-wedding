@@ -1617,50 +1617,66 @@ img {
 /* ───────────────────────── Music toggle ───────────────────────── */
 .music {
   position: fixed;
+  top: max(14px, env(safe-area-inset-top));
   right: max(14px, env(safe-area-inset-right));
-  bottom: max(14px, env(safe-area-inset-bottom));
-  z-index: 40;
-  width: 46px;
-  height: 46px;
+  z-index: 80;
+  width: 36px;
+  height: 36px;
+  padding: 0;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(214, 178, 100, 0.75);
-  background: rgba(40, 6, 12, 0.72);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  color: var(--gold-light);
+  border: 1px solid rgba(214, 178, 100, 0.7);
+  background: transparent;
+  color: #e3c47e;
   cursor: pointer;
-  box-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.55);
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.55));
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color 0.3s, color 0.3s, opacity 0.3s;
 }
-.music.is-on::after {
-  content: '';
+.music:not(.is-on) {
+  color: rgba(227, 196, 126, 0.75);
+  border-color: rgba(214, 178, 100, 0.45);
+}
+.music:focus-visible {
+  outline: 1px solid #e3c47e;
+  outline-offset: 3px;
+}
+.music__bars {
   position: absolute;
-  inset: -5px;
-  border-radius: 50%;
-  border: 1px solid rgba(214, 178, 100, 0.5);
-  animation: ripple 2.4s ease-out infinite;
+  bottom: -9px;
+  left: 50%;
+  display: flex;
+  gap: 2px;
+  transform: translateX(-50%);
+  height: 5px;
+  align-items: flex-end;
 }
-@keyframes ripple {
-  from {
-    transform: scale(0.9);
-    opacity: 1;
+.music__bars i {
+  width: 2px;
+  height: 100%;
+  background: #e3c47e;
+  border-radius: 1px;
+  animation: eq 1.1s ease-in-out infinite;
+}
+.music__bars i:nth-child(2) {
+  animation-delay: -0.4s;
+}
+.music__bars i:nth-child(3) {
+  animation-delay: -0.75s;
+}
+@keyframes eq {
+  0%,
+  100% {
+    transform: scaleY(0.35);
   }
-  to {
-    transform: scale(1.35);
-    opacity: 0;
-  }
-}
-.music .wave1,
-.music .wave2 {
-  animation: wave 1.6s ease-in-out infinite;
-}
-.music .wave2 {
-  animation-delay: 0.3s;
-}
-@keyframes wave {
   50% {
-    opacity: 0.35;
+    transform: scaleY(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .music__bars i {
+    animation: none;
   }
 }
 

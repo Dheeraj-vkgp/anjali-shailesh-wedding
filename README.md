@@ -37,8 +37,8 @@ Values marked `PLACEHOLDER` are sample text and must be replaced.
 - **Photos:** put files in `public/media/` (e.g. `public/media/couple-1.jpg`) and set
   `photos.gratitude: 'media/couple-1.jpg'` and `photos.thankYou: 'media/couple-2.jpg'`.
   Portrait images about 1080×1600 work best. **Until then, AI-generated stand-in couple photos are shown. They are not the real couple and must be replaced.**
-- **Music:** put an mp3 in `public/media/` and set `music.src: 'media/song.mp3'`.
-  With no file set, a gentle generated tanpura drone with a temple bell plays, so no copyrighted audio ships.
+- **Music:** the song is "Mangal Rang". Put the licensed file at `public/media/mangal-rang.mp3` and set `music.src: 'media/mangal-rang.mp3'`.
+  With no file set, no music plays and the music button stays hidden (no substitute track).
 - **Date:** `event.dateTime` uses ISO format with the venue's time-zone offset
   (`2027-02-18T18:30:00+05:30`). The weekday, countdown and calendar files update automatically.
 - **Map:** set `venue.mapQuery` to the venue's exact Google Maps name or `"lat,lng"`.

@@ -165,12 +165,18 @@ export const config = {
 
   music: {
     /**
-     * Background music file (mp3/m4a) placed in /public/media/, e.g. 'media/song.mp3'.
-     * Leave null to use the built-in, gently generated tanpura & bells ambience.
-     * Music only ever starts after the guest taps "Open the invitation".
+     * "Mangal Rang" (Ramayana: Part One, A. R. Rahman; Arijit Singh & Shreya Ghoshal).
+     * Put the licensed audio file at public/media/mangal-rang.mp3 and set:
+     *   src: 'media/mangal-rang.mp3'
+     * Until then no music plays and the music button stays hidden.
+     * No other song is substituted.
      */
     src: null as string | null,
-    volume: 0.5,
+    volume: 0.6,
+    /** Seconds into the track to begin, if the recording has silence at the start. */
+    startAt: 0,
+    /** The song swells in over the doors opening and the card arriving. */
+    fadeInMs: 3500,
   },
 }
 
