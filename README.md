@@ -12,7 +12,7 @@ React, TypeScript, Vite, React Three Fiber (Three.js) and Framer Motion.
 5. **With Grateful Hearts**: a couple photo with parallax, and a message card that tilts into place.
 6. **Blessed by tradition**: a velvet panel with the monogram and a live countdown, plus **Add to calendar** (Google, or an .ics file for Apple and Outlook).
 7. **Venue**: the venue name, day and time, address, an embedded Google Map, and **Google Maps** / **Waze** buttons.
-8. **Kindly RSVP**: name, accept or decline, number of guests (1–5+), an optional wish, then a wax-seal confirmation.
+8. **Kindly RSVP**: currently switched off (the component is kept in src/components/Rsvp.tsx; add `<Rsvp />` back in App.tsx to restore it).
 9. **Thank you**: the couple photo and the signature.
 
 A floating music button (bottom right) is available on every screen after opening.

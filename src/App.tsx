@@ -8,8 +8,8 @@ import Gratitude from './components/Gratitude'
 import Hero from './components/Hero'
 import Intro from './components/Intro'
 import MusicToggle from './components/MusicToggle'
-import Rsvp from './components/Rsvp'
 import ThankYou from './components/ThankYou'
+import MadeWith from './components/MadeWith'
 import Venue from './components/Venue'
 import { config } from './config'
 import { music } from './lib/music'
@@ -40,8 +40,8 @@ export default function App() {
         <Countdown />
         <Celebrations />
         <Venue />
-        <Rsvp />
         <ThankYou />
+        <MadeWith />
       </main>
       )}
 
