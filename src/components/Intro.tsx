@@ -3,7 +3,6 @@ import { Suspense, lazy, useEffect, useMemo, useState } from 'react'
 import { img, plate, preload } from '../assets'
 import { config } from '../config'
 import { music } from '../lib/music'
-import { dateParts } from '../lib/date'
 import { Monogram } from './Ornaments'
 
 const IntroScene = lazy(() => import('../three/IntroScene'))
@@ -101,9 +100,6 @@ export default function Intro({ onOpenStart, onOpened }: { onOpenStart: () => vo
               <span>{bride.fullName}</span>
               <span className="amp">&amp;</span>
               <span>{groom.fullName}</span>
-            </p>
-            <p className="intro__date">
-              {dateParts.weekday}, {dateParts.day} {dateParts.month} {dateParts.year}
             </p>
             <motion.button className="btn-open" onClick={open} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.1, duration: 0.9 }}>
               <span className="btn-open__shine" />

@@ -267,23 +267,55 @@ img {
   mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0);
   opacity: 0.85;
 }
+.monogram__ring--inner {
+  inset: 6px;
+  opacity: 0.45;
+}
+.monogram__gem {
+  position: absolute;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  background: var(--foil) center / 120px;
+  transform: rotate(45deg);
+}
+.monogram__gem--top {
+  top: 3px;
+}
+.monogram__gem--bottom {
+  bottom: 3px;
+}
+.monogram__letters {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.04em;
+  font-size: 40px;
+  line-height: 1;
+  filter: drop-shadow(0 1px 1px rgba(40, 18, 0, 0.55));
+}
+.monogram--lg .monogram__letters {
+  font-size: 48px;
+}
 .monogram__a,
 .monogram__b {
-  position: absolute;
-  font-family: var(--script);
-  font-size: 58px;
-  line-height: 1.2;
-  padding: 0 0.1em;
-}
-.monogram--lg .monogram__a,
-.monogram--lg .monogram__b {
-  font-size: 72px;
+  font-family: var(--caps);
+  font-weight: 600;
+  letter-spacing: 0;
 }
 .monogram__a {
-  transform: translate(-22%, -8%);
+  transform: translateY(-0.12em);
 }
 .monogram__b {
-  transform: translate(26%, 12%);
+  transform: translateY(0.12em);
+}
+.monogram__amp {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.5em;
+  margin: 0 0.06em;
 }
 
 /* ───────────────────────── Intro ───────────────────────── */
@@ -1979,4 +2011,13 @@ img {
   .family-note__phones {
     grid-template-columns: 1fr;
   }
+}
+
+.celebration {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 70;
+  pointer-events: none;
 }

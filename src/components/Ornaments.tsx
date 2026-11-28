@@ -16,8 +16,14 @@ export function Monogram({ size = 'md' }: { size?: 'md' | 'lg' }) {
   return (
     <div className={`monogram monogram--${size}`} aria-label={`${a} and ${b}`}>
       <span className="monogram__ring" />
-      <span className="monogram__a foil">{a}</span>
-      <span className="monogram__b foil">{b}</span>
+      <span className="monogram__ring monogram__ring--inner" />
+      <span className="monogram__gem monogram__gem--top" />
+      <span className="monogram__gem monogram__gem--bottom" />
+      <span className="monogram__letters" aria-hidden>
+        <span className="monogram__a foil">{a}</span>
+        <span className="monogram__amp foil">&amp;</span>
+        <span className="monogram__b foil">{b}</span>
+      </span>
     </div>
   )
 }

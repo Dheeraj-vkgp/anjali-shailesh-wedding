@@ -1,14 +1,17 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
-import { useRef, useState } from 'react'
+import { useCallback, useRef, useState } from 'react'
 import { img } from '../assets'
 import { config } from '../config'
 import { dateParts, googleCalendarUrl } from '../lib/date'
 import { PhysicalCard, Reveal } from './common'
 import { Divider } from './Ornaments'
 import ScratchCard from './ScratchCard'
+import Celebration from './Celebration'
 
 export default function DateReveal() {
   const [shown, setShown] = useState(false)
+  const [party, setParty] = useState(false)
+  const endParty = useCallback(() => setParty(false), [])
   const inv = config.invitation
   const ref = useRef<HTMLElement>(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] })
@@ -34,7 +37,12 @@ export default function DateReveal() {
 
         <PhysicalCard className="card card--arch card--date" tilt={shown}>
           <img className="card__stock" src={img.cardArch} alt="" />
-          <ScratchCard onReveal={() => setShown(true)}>
+          <ScratchCard
+            onReveal={() => {
+              setShown(true)
+              setParty(true)
+            }}
+          >
             <div className="date__face">
               <p className="date__month ink-soft">{dateParts.month}</p>
               <p className="date__day ink">{dateParts.day}</p>
@@ -66,6 +74,7 @@ export default function DateReveal() {
           Save the date <span aria-hidden>→</span>
         </motion.a>
       </div>
+      {party && <Celebration onDone={endParty} />}
     </section>
   )
 }

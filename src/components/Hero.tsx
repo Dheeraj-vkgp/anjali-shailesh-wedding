@@ -31,7 +31,7 @@ export default function Hero({ entered }: { entered: boolean }) {
         transition={{ duration: 2.3, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
         transformTemplate={(_, g) => `perspective(1300px) ${g}`}
       >
-        <PhysicalCard enter="none" className="card card--arch">
+        <PhysicalCard enter="none" tilt={false} className="card card--arch">
           <img className="card__stock" src={img.cardArch} alt="" />
           <div className="card__content card__content--arch">
             <motion.img className="card__kalash" src={img.kalash} alt="" {...line(0)} />
