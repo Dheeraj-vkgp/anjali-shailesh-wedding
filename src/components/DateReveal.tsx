@@ -35,7 +35,7 @@ export default function DateReveal() {
           </p>
         </Reveal>
 
-        <PhysicalCard className="card card--arch card--date" tilt={shown}>
+        <PhysicalCard className="card card--arch card--date">
           <img className="card__stock" src={img.cardArch} alt="" />
           <ScratchCard
             onReveal={() => {

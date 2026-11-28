@@ -39,7 +39,7 @@ export default function Families() {
     <section className="families velvet-scene" id="families">
       <Garlands side="left" />
       <Garlands side="right" />
-      <PhysicalCard className="card card--rect">
+      <PhysicalCard enter="royal" className="card card--rect families__royal">
         <img className="card__stock" src={img.cardRect} alt="" />
         <div className="card__content card__content--rect">
           <p className="kicker">{inv.familiesKicker}</p>

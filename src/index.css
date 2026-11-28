@@ -171,12 +171,16 @@ img {
 /* ───────────────────────── Physical stationery ───────────────────────── */
 .pcard-enter {
   position: relative;
-  transform-style: preserve-3d;
 }
+/* cards sit flat and straight; depth comes only from a soft static shadow */
 .pcard {
   position: relative;
-  transform-style: preserve-3d;
-  will-change: transform, filter;
+  filter: drop-shadow(0 18px 18px rgba(30, 5, 5, 0.45)) drop-shadow(0 2px 4px rgba(30, 5, 5, 0.35));
+}
+/* the royal card hangs from its top edge as it is presented */
+.pcard-enter--royal {
+  transform-origin: 50% 0;
+  will-change: transform, opacity;
 }
 .card {
   margin: 0 auto;
@@ -197,7 +201,7 @@ img {
   justify-content: center;
   text-align: center;
 }
-/* light raking across the stock: a sheen that follows the tilt */
+/* light raking across the stock */
 .pcard::after {
   content: '';
   position: absolute;

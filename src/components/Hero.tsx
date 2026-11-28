@@ -26,12 +26,11 @@ export default function Hero({ entered }: { entered: boolean }) {
       {/* the invitation is carried forward out of the light */}
       <motion.div
         className="hero__card-wrap"
-        initial={{ opacity: 0, y: 140, scale: 0.72, rotateX: 38 }}
-        animate={entered ? { opacity: 1, y: 0, scale: 1, rotateX: 0 } : {}}
-        transition={{ duration: 2.3, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
-        transformTemplate={(_, g) => `perspective(1300px) ${g}`}
+        initial={{ opacity: 0, scale: 0.94 }}
+        animate={entered ? { opacity: 1, scale: 1 } : {}}
+        transition={{ duration: 2, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
       >
-        <PhysicalCard enter="none" tilt={false} className="card card--arch">
+        <PhysicalCard enter="none" className="card card--arch">
           <img className="card__stock" src={img.cardArch} alt="" />
           <div className="card__content card__content--arch">
             <motion.img className="card__kalash" src={img.kalash} alt="" {...line(0)} />
