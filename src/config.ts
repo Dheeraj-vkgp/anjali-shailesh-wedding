@@ -171,7 +171,7 @@ export const config = {
      * Until then no music plays and the music button stays hidden.
      * No other song is substituted.
      */
-    src: null as string | null,
+    src: 'media/mangal-rang.mp3' as string | null,
     volume: 0.6,
     /** Seconds into the track to begin, if the recording has silence at the start. */
     startAt: 0,
