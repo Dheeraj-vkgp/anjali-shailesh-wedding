@@ -1,3 +1,13 @@
+/* A clearer calligraphic capital S (Great Vibes, SIL OFL) used only for the
+   letter S inside the Pinyon Script names, e.g. "Shailesh". */
+@font-face {
+  font-family: 'Script Capital S';
+  src: url('./assets/fonts/great-vibes-s.woff2') format('woff2');
+  unicode-range: U+0053;
+  font-display: block;
+  size-adjust: 90%;
+}
+
 /* ───────────────────────── Tokens ─────────────────────────
    Single, deliberate visual world (burgundy / antique gold / ivory) —
    intentionally not theme-switching. Metals come from the gold-leaf
@@ -17,7 +27,7 @@
 
   --serif: 'Cormorant Garamond', 'Times New Roman', serif;
   --caps: 'Cinzel', 'Trajan Pro', serif;
-  --script: 'Pinyon Script', 'Great Vibes', cursive;
+  --script: 'Script Capital S', 'Pinyon Script', cursive;
 
   --foil: url('./assets/img/goldfoil.webp');
   --paper: url('./assets/img/paper.webp');
