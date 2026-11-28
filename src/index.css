@@ -1,11 +1,11 @@
-/* A clearer calligraphic capital S (Great Vibes, SIL OFL) used only for the
-   letter S inside the Pinyon Script names, e.g. "Shailesh". */
+/* Balanced, clearly readable capitals for the couple's names: the A of Anjali
+   and the S of Shailesh both come from Allura (SIL OFL), so they match in size
+   and weight; every other letter stays in Pinyon Script. */
 @font-face {
-  font-family: 'Script Capital S';
-  src: url('./assets/fonts/great-vibes-s.woff2') format('woff2');
-  unicode-range: U+0053;
+  font-family: 'Script Capitals';
+  src: url('./assets/fonts/allura-caps.woff2') format('woff2');
+  unicode-range: U+0041, U+0053;
   font-display: block;
-  size-adjust: 90%;
 }
 
 /* ───────────────────────── Tokens ─────────────────────────
@@ -27,7 +27,7 @@
 
   --serif: 'Cormorant Garamond', 'Times New Roman', serif;
   --caps: 'Cinzel', 'Trajan Pro', serif;
-  --script: 'Script Capital S', 'Pinyon Script', cursive;
+  --script: 'Script Capitals', 'Pinyon Script', cursive;
 
   --foil: url('./assets/img/goldfoil.webp');
   --paper: url('./assets/img/paper.webp');
