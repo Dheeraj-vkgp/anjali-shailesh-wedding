@@ -89,14 +89,10 @@ export const config = {
       'With the infinite blessings and grace of the Almighty, we cordially invite you to the auspicious wedding ceremony of Anjali Humne (Sonu) and Shailesh Bhimkar (Tillu). Please grace this joyous occasion with your presence and bless the bride and groom with your love and good wishes. Your presence will make our celebration truly memorable.',
 
     traditionKicker: 'With the Blessings of Lord Ganesha',
-    traditionTitle: ['O Lord Ganesha,', 'remover of obstacles'],
-    /** Shown line by line. */
-    traditionMessage: [
-      'and bestower of auspiciousness,',
-      'Son of Goddess Gauri,',
-      'we offer our first invitation to You,',
-      'the divine presence of Brahma, Vishnu and Mahesh.',
-    ],
+    /** Ganesha mantra in English letters (no Devanagari), one line each. */
+    traditionMantra: ['Vakratunda Mahakaya', 'Suryakoti Samaprabha', 'Nirvighnam Kuru Me Deva', 'Sarva-Karyeshu Sarvada'],
+    traditionMeaning:
+      'O Lord with the curved trunk and mighty form, whose brilliance is equal to millions of suns, please remove all obstacles from our endeavours, always.',
   },
 
   venue: {

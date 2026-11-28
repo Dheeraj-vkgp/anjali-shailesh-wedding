@@ -56,20 +56,16 @@ export default function Countdown() {
           <p className="kicker kicker--gold">{inv.traditionKicker}</p>
         </Reveal>
         <Reveal delay={0.1}>
-          <h2 className="tradition__title">
-            <span>{inv.traditionTitle[0]}</span>
-            <span className="foil">{inv.traditionTitle[1]}</span>
+          <h2 className="mantra">
+            {inv.traditionMantra.map((l) => (
+              <span key={l} className="mantra__line">
+                {l}
+              </span>
+            ))}
           </h2>
         </Reveal>
         <Reveal delay={0.2}>
-          <p className="tradition__msg">
-            {inv.traditionMessage.map((l) => (
-              <span key={l}>
-                {l}
-                <br />
-              </span>
-            ))}
-          </p>
+          <p className="mantra__meaning">“{inv.traditionMeaning}”</p>
         </Reveal>
         <Reveal delay={0.25}>
           {c.done ? (
